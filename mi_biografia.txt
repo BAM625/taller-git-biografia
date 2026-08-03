@@ -12,3 +12,12 @@ Metas de aprendizaje
 
 Quiero ser mas aplicado, poder aprender más 
 conocer y ser alguien con gran conocimiento en programación
+
+
+Herramientas que estoy aprendiendo
+
+ Git y GitHub (control de versiones)
+ Java
+ MySQL
+ Visual Studio Code
+ NetBeans
